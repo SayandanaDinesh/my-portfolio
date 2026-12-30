@@ -1,0 +1,29 @@
+
+.experience {
+  background-color: #f2e8e8;
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.experience-content {
+  max-width: 850px;
+  margin: 40px auto 0;
+}
+
+.experience-content h3 {
+  color: #101b70;
+  font-size: 21px;
+  margin: 30px 0 10px;
+}
+
+.experience-subtitle {
+  color: #c02b83;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.experience-content p {
+  color: #444;
+  font-size: 16px;
+  line-height: 1.8;
+}
